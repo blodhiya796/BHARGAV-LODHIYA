@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Royal Jewels</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">ROYAL <span>JEWELS</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="collections.html">Collections</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a class="active" href="register.html">Register</a>
+        <button class="theme-toggle" id="themeToggle">🌙 Dark</button>
+    </nav>
+</header>
+
+<section class="form-section">
+    <form id="registerForm" novalidate>
+        <h2>Create Account</h2>
+        <p class="section-desc">Join the Royal Jewels family</p>
+
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter full name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" placeholder="Enter email address" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" placeholder="Enter 10 digit number" pattern="[0-9]{10}" required>
+
+        <label>Password</label>
+        <input type="password" id="password" name="password" placeholder="Minimum 6 characters" minlength="6" required>
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm password" required>
+
+        <button type="submit" class="main-btn">Create Account</button>
+        <p class="message" aria-live="polite"></p>
+
+        <p class="form-link">Already have an account? <a href="login.html">Login Now</a></p>
+    </form>
+</section>
+
+<footer>
+    <h2>ROYAL <span>JEWELS</span></h2>
+    <p>© 2026 Royal Jewels. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Royal Jewels</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">ROYAL <span>JEWELS</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="collections.html">Collections</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a class="active" href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <button class="theme-toggle" id="themeToggle">🌙 Dark</button>
+    </nav>
+</header>
+
+<section class="form-section">
+    <form id="loginForm" novalidate>
+        <h2>Welcome Back</h2>
+        <p class="section-desc">Login to Royal Jewels</p>
+
+        <label>Email Address</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter password" minlength="6" required>
+
+        <button type="submit" class="main-btn">Login</button>
+        <p class="message" aria-live="polite"></p>
+
+        <p class="form-link">Don't have an account? <a href="register.html">Register Now</a></p>
+    </form>
+</section>
+
+<footer>
+    <h2>ROYAL <span>JEWELS</span></h2>
+    <p>© 2026 Royal Jewels. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

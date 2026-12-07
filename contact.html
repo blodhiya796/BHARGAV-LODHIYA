@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Royal Jewels</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">ROYAL <span>JEWELS</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="collections.html">Collections</a>
+        <a href="about.html">About</a>
+        <a class="active" href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <button class="theme-toggle" id="themeToggle">🌙 Dark</button>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <h1>Contact Us</h1>
+    <p>We would love to hear from you.</p>
+</section>
+
+<section class="form-section">
+    <form id="contactForm" novalidate>
+        <h2>Send Us A Message</h2>
+
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Message</label>
+        <textarea name="message" placeholder="Write your message" required></textarea>
+
+        <button class="main-btn" type="submit">Send Message</button>
+        <p class="message" aria-live="polite"></p>
+    </form>
+</section>
+
+<footer>
+    <h2>ROYAL <span>JEWELS</span></h2>
+    <p>© 2026 Royal Jewels. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
